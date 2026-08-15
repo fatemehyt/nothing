@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beauty Shop | فروشگاه لوازم آرایشی</title>
+
+  <style>
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: #111;
+      color: #f7f7f7;
+    }
+
+    
+    header {
+      background: #1a1a1a;
+      border-bottom: 2px solid #ff69b4;
+      padding: 12px 20px;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .logo {
+      font-weight: bold;
+      color: #ff69b4;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    
+    nav a {
+      color: #e0e0e0;
+      text-decoration: none;
+      margin: 0 8px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      background: #ff69b4;
+      color: #111;
+    }
+
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #222;
+      border: 1px solid #444;
+      border-radius: 20px;
+      padding: 6px 12px;
+    }
+
+    .search-box input {
+      background: transparent;
+      border: none;
+      outline: none;
+      color: #fff;
+      width: 220px;
+      font-size: 14px;
+    }
+
+    .search-box input::placeholder { color: #888; }
+
+    
+    .content {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      color: #ff69b4;
+      border-bottom: 2px solid #333;
+      padding-bottom: 8px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #1c1c1c;
+      border: 1px solid #2e2e2e;
+      border-radius: 10px;
+      padding: 16px;
+      margin: 14px 0;
+    }
+
+    .card h3 { margin: 0 0 8px; color: #ff8fcb; }
+
+    .card p { margin: 0; line-height: 1.9; color: #ccc; }
+
+    .tag {
+      display: inline-block;
+      background: #ff69b4;
+      color: #111;
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 12px;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      border-top: 2px solid #333;
+      text-align: center;
+      color: #888;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#">💄 Beauty Shop</a>
+
+    <nav>
+      <a href="محصولات.html">محصولات</a>
+      <a href="درباره ما.html">درباره ما</a>
+    </nav>
+
+    <div class="search-box">
+      <input id="search" type="text" placeholder="جستجو: رژ، کرم پودر، ماسک...">
+    </div>
+  </div>
+</header>
+
+
+<div class="content">
+
+  
+  <div class="card" id="about">
+    <h3>به فروشگاه ما خوش آمدی 🌸</h3>
+    <p>
+      اینجا می‌تونی محصولات آرایشی رو ببینی، راهنمای استفاده‌شون رو بخونی،
+      و با جستجو سریع پیداش کنی. تم سایت صورتی و مشکی، ساده و خوش‌خوانه.
+    </p>
+  </div>
+
+  
+  <h2 id="products">🛍️ محصولات</h2>
+
+  <div class="card">
+    <span class="tag">کرم پودر</span>
+    <h3>کرم پودر سبک و یکدست</h3>
+    <p>
+      برای پوست‌های نرمال تا چرب مناسبه. با مقدار کم شروع کن، لایه‌ای بزن
+      و آخر با پودر فیکس کن. اگر پوستت خشکه، قبلش مرطوب‌کننده بزن.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">کانسیلر</span>
+    <h3>کانسیلر ضد تیرگی و لک</h3>
+    <p>
+      روی تیرگی‌ها نقطه‌ای بزن و با ضربه‌های اسفنج پخش کن.
+      برای زیر چشم کم بکش تا جمع نشه.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">رژ لب</span>
+    <h3>رژ مات مخملی</h3>
+    <p>
+      قبل از رژ، لب رو نرم کن. خط لب رو با همین رنگ بکش، بعد سطح لب رو پر کن.
+      اگه خشک شد، لایه نازک بالم زیرش بزن.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">ریمل</span>
+    <h3>ریمل حجم‌دهنده ضدآب</h3>
+    <p>
+      از ریشه مژه به سمت نوک بکش. برای حجم بیشتر، لایه دوم رو قبل از
+      خشک شدن اولی بزن. با پاک‌کننده دو فاز پاکش کن.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">پرایمر</span>
+    <h3>پرایمر پرکننده منافذ</h3>
+    <p>
+      روی نواحی پر منافذ بزن و ۱ تا ۲ دقیقه صبر کن، بعد کرم پودر بزن.
+      این کار آرایش رو ماندگارتر و صاف‌تر می‌کنه.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">سایه</span>
+    <h3>پالت سایه صورتی و خنثی</h3>
+    <p>
+      رنگ روشن رو به کل پلک بزن، رنگ تیره‌تر رو گوشه بیرونی اضافه کن،
+      و آخر با براش تمیز مرزها رو محو کن.
+    </p>
+  </div>
+
+
+  <h2 id="guides">📚 راهنماها</h2>
+
+  <div class="card">
+    <span class="tag">مراقبت پوست</span>
+    <h3>چطور کرم پودر مناسب انتخاب کنیم؟</h3>
+    <p>
+      نوع پوستت تعیین‌کننده فینیشه: پوست چرب = مات، پوست خشک = آبرسان،
+      پوست مختلط = نچرال. تست روی خط فک بهترین معیاره.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">آرایش چشم</span>
+    <h3>آرایش زیر چشم بدون جمع شدن کانسیلر</h3>
+    <p>
+      علت چروک شدن، مقدار زیاد محصول یا خشک بودن پوسته. اول مرطوب‌کننده
+      دور چشم بزن، بعد مقدار کم کانسیلر.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">رژ لب</span>
+    <h3>رژ مات یا براق؟</h3>
+    <p>
+      رژ مات ظاهر مرتب‌تری می‌ده ولی خشک‌تره. رژ براق راحت‌تر پخش می‌شه
+      و برای لب‌های خشک بهتره. اگه خط لب مشخصه، پرایمر لب بزن.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">مژه</span>
+    <h3>ریمل ضدآب رو چطور بزنیم که تکه نشه؟</h3>
+    <p>
+      اول مژه‌ها رو جدا کن، بعد یک لایه نازک بزن و بذار کمی خشک بشه.
+      برای پاک کردن، پاک‌کننده دو فاز استفاده کن.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">پایه آرایش</span>
+    <h3>کِی پرایمر لازمه؟</h3>
+    <p>
+      اگه منافذ پوستت بزرگه یا بافت ناهموار داری، پرایمر کمک می‌کنه.
+      فقط روی نواحی هدف بزن تا آرایش کیکی نشه.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">آرایش چشم</span>
+    <h3>گرادیانت سایه قدم به قدم</h3>
+    <p>
+      سه رنگ بردار: روشن برای کل پلک، متوسط برای پخش، تیره برای گوشه بیرونی.
+      آخر با براش تمیز مرزها رو نرم کن.
+    </p>
+  </div>
+
+</div>
+
+
+<footer>
+  <p>© Beauty Shop — تمام حقوق محفوظ است 💗</p>
+</footer>
+
+
+<script>
+  const searchInput = document.getElementById("search");
+  const cards = document.querySelectorAll(".card");
+
+  searchInput.addEventListener("input", function () {
+    
+    const query = searchInput.value.trim().toLowerCase();
+
+    cards.forEach(function (card) {
+
+      const text = card.textContent.toLowerCase();
+
+      
+      if (text.includes(query)) {
+        card.style.display = "block";
+      } else {
+        card.style.display = "none";
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
